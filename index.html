@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(359%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(29%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#7b3a14">
+<meta name="description" content="Project Spectrum · Federated Wireless · Permira VIII | deployed with HTMLaunch">
+<link rel="canonical" href="https://jbarry0803.github.io/project-spectrum-federated-wireless-perm/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Spectrum · Federated Wireless · Permira VIII">
+<meta property="og:title" content="Project Spectrum · Federated Wireless · Permira VIII">
+<meta property="og:description" content="Project Spectrum · Federated Wireless · Permira VIII | deployed with HTMLaunch">
+<meta property="og:url" content="https://jbarry0803.github.io/project-spectrum-federated-wireless-perm/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjbarry0803.github.io%2Fproject-spectrum-federated-wireless-perm%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Project Spectrum · Federated Wireless · Permira VIII">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project Spectrum · Federated Wireless · Permira VIII">
+<meta name="twitter:description" content="Project Spectrum · Federated Wireless · Permira VIII | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjbarry0803.github.io%2Fproject-spectrum-federated-wireless-perm%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Project Spectrum · Federated Wireless · Permira VIII">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Spectrum · Federated Wireless · Permira VIII</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a1628;
+  --bg2:#0f1d33;
+  --bg3:#14243f;
+  --ink:#e8eaef;
+  --ink-dim:#8a95a9;
+  --ink-faint:#5a6378;
+  --white:#ffffff;
+  --orange:#EC7016;
+  --orange-bright:#FF8A2E;
+  --orange-glow:rgba(236,112,22,0.12);
+  --blue:#4A7FB8;
+  --blue-deep:#2B5278;
+  --gold:#D4A84B;
+  --red:#C44040;
+  --green:#4A9D5B;
+  --rule:#263859;
+  --rule-bright:#34486e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;font-size:14px;line-height:1.55;min-height:100vh}
+
+/* SLIDE LAYOUT */
+.slide{max-width:1280px;margin:0 auto;padding:60px 64px 80px;min-height:100vh;border-bottom:1px solid var(--rule);position:relative;scroll-margin-top:60px}
+.slide.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:80px 64px}
+.slide-header{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:18px;margin-bottom:32px;border-bottom:1px solid var(--rule)}
+.slide-num{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.18em;color:var(--orange);text-transform:uppercase;font-weight:600}
+.slide-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.18em;color:var(--ink-faint);text-transform:uppercase;font-weight:500}
+
+/* NAV */
+.topnav{position:fixed;top:0;left:0;right:0;background:rgba(10,22,40,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);z-index:100;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}
+.topnav-brand{font-family:'Crimson Pro',serif;font-size:14px;font-weight:600;letter-spacing:-0.01em;color:var(--white)}
+.topnav-brand em{color:var(--orange);font-style:normal}
+.topnav-links{display:flex;gap:4px;flex-wrap:wrap}
+.topnav-link{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-faint);text-decoration:none;padding:6px 10px;border-radius:2px;letter-spacing:0.08em;font-weight:500;transition:all 0.15s}
+.topnav-link:hover{color:var(--orange);background:rgba(236,112,22,0.08)}
+
+/* COVER */
+.cover-top{display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;color:var(--ink-faint);text-transform:uppercase}
+.cover-mark{display:flex;align-items:center;gap:10px}
+.cover-logo{width:28px;height:28px;background:var(--orange);position:relative;clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%)}
+.cover-main{display:flex;flex-direction:column;justify-content:center;flex:1;padding:60px 0}
+.cover-kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.28em;color:var(--orange);text-transform:uppercase;font-weight:600;margin-bottom:24px}
+.cover-title{font-family:'Crimson Pro',serif;font-weight:700;font-size:clamp(52px,7vw,88px);line-height:0.98;letter-spacing:-0.03em;color:var(--white);margin-bottom:18px}
+.cover-title em{font-style:italic;color:var(--orange);font-weight:600}
+.cover-sub{font-family:'Crimson Pro',serif;font-size:22px;line-height:1.4;color:var(--ink);font-weight:400;max-width:820px;margin-bottom:36px;font-style:italic}
+.cover-meta{display:flex;gap:40px;padding-top:24px;border-top:1px solid var(--rule);max-width:820px}
+.cover-meta-item{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;color:var(--ink-faint);text-transform:uppercase}
+.cover-meta-item strong{display:block;font-family:'Crimson Pro',serif;font-size:18px;color:var(--white);letter-spacing:-0.01em;text-transform:none;font-weight:600;margin-top:4px}
+.cover-bot{display:flex;justify-content:space-between;align-items:flex-end;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.18em;color:var(--ink-faint);text-transform:uppercase;padding-top:30px;border-top:1px solid var(--rule)}
+.cover-bot strong{color:var(--ink);font-weight:500}
+
+/* HEADLINE */
+h1.slide-title{font-family:'Crimson Pro',serif;font-weight:700;font-size:44px;line-height:1.08;letter-spacing:-0.02em;color:var(--white);margin-bottom:14px}
+h1.slide-title em{font-style:italic;color:var(--orange);font-weight:600}
+.slide-subtitle{font-family:'Crimson Pro',serif;font-style:italic;font-size:18px;color:var(--ink-dim);font-weight:400;max-width:820px;line-height:1.5;margin-bottom:32px}
+
+/* TYPOGRAPHY */
+.slide h2{font-family:'Crimson Pro',serif;font-weight:600;font-size:26px;line-height:1.25;color:var(--white);margin:34px 0 14px;letter-spacing:-0.01em}
+.slide h2 em{font-style:italic;color:var(--orange);font-weight:500}
+.slide h3{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--white);margin:24px 0 10px;letter-spacing:-0.005em;text-transform:uppercase;letter-spacing:0.06em;font-size:12px}
+.slide p{margin-bottom:12px;color:var(--ink);font-size:14px;line-height:1.65}
+.slide p strong{color:var(--white);font-weight:600}
+.slide p em{font-style:italic;color:var(--orange);font-weight:400}
+
+/* GRID LAYOUTS */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:20px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:20px 0}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:20px 0}
+.grid-left{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin:20px 0;align-items:start}
+
+/* STAT BLOCKS */
+.stat-block{background:var(--bg2);border:1px solid var(--rule);padding:22px 24px;position:relative}
+.stat-block.orange{border-left:3px solid var(--orange)}
+.stat-block.blue{border-left:3px solid var(--blue)}
+.stat-block.big{padding:28px 30px}
+.stat-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.16em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:8px;font-weight:600}
+.stat-value{font-family:'Crimson Pro',serif;font-size:34px;font-weight:700;color:var(--white);line-height:1;letter-spacing:-0.02em}
+.stat-value.orange{color:var(--orange)}
+.stat-value.gold{color:var(--gold)}
+.stat-value.green{color:var(--green)}
+.stat-value.big{font-size:44px}
+.stat-sub{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--ink-faint);margin-top:6px;letter-spacing:0.04em}
+
+/* BOTTOM LINE */
+.bottom-line{background:linear-gradient(135deg,var(--bg2) 0%,var(--bg3) 100%);border:1px solid var(--orange);border-left:4px solid var(--orange);padding:28px 32px;margin:28px 0;position:relative}
+.bl-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:var(--orange);text-transform:uppercase;font-weight:700;margin-bottom:12px}
+.bl-text{font-family:'Crimson Pro',serif;font-size:20px;line-height:1.5;color:var(--white);font-weight:400}
+.bl-text strong{color:var(--orange);font-weight:600}
+.bl-text em{font-style:italic;color:var(--ink)}
+
+/* THESIS CARD */
+.thesis-card{background:var(--bg2);border:1px solid var(--rule);padding:26px 28px;position:relative;height:100%}
+.thesis-card::before{content:attr(data-num);position:absolute;top:-14px;left:22px;background:var(--orange);color:var(--white);font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;padding:3px 10px;letter-spacing:0.14em}
+.thesis-title{font-family:'Crimson Pro',serif;font-size:20px;font-weight:600;color:var(--white);margin-bottom:10px;margin-top:8px;line-height:1.25;letter-spacing:-0.01em}
+.thesis-title em{color:var(--orange);font-style:italic;font-weight:500}
+.thesis-body{font-size:13px;color:var(--ink-dim);line-height:1.6}
+.thesis-body strong{color:var(--ink);font-weight:500}
+
+/* TABLES */
+.data-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:14px 0 22px;background:var(--bg2);border:1px solid var(--rule)}
+.data-table th{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.14em;text-transform:uppercase;text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule-bright);background:var(--bg3);color:var(--ink-faint);font-weight:600}
+.data-table th.r{text-align:right}
+.data-table td{padding:11px 14px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.5;color:var(--ink)}
+.data-table tr:last-child td{border-bottom:none}
+.data-table .name{font-weight:500;color:var(--white)}
+.data-table .num{font-family:'IBM Plex Mono',monospace;font-size:12px;text-align:right;font-weight:500}
+.data-table .mono{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-dim)}
+.data-table tr.subtotal td{background:var(--bg3);font-weight:600;border-top:1px solid var(--rule-bright)}
+.data-table tr.total td{background:var(--bg3);font-weight:700;border-top:2px solid var(--orange);color:var(--orange)}
+.data-table tr.highlight{background:rgba(236,112,22,0.06)}
+.data-table tr.highlight td.num{color:var(--orange);font-weight:600}
+.data-table td.orange{color:var(--orange);font-weight:600}
+.data-table td.green{color:var(--green);font-weight:600}
+.data-table td.red{color:var(--red);font-weight:600}
+
+/* KPI ROW */
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--rule);border:1px solid var(--rule);margin:18px 0 26px}
+.kpi-cell{background:var(--bg2);padding:20px 22px}
+.kpi-label{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:8px;font-weight:600}
+.kpi-val{font-family:'Crimson Pro',serif;font-size:28px;font-weight:700;color:var(--white);line-height:1;letter-spacing:-0.02em}
+.kpi-val.orange{color:var(--orange)}
+.kpi-val.gold{color:var(--gold)}
+.kpi-val.green{color:var(--green)}
+.kpi-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-faint);margin-top:5px;letter-spacing:0.04em}
+
+/* CHART */
+.chart-wrap{background:var(--bg2);border:1px solid var(--rule);padding:22px 24px;margin:14px 0 24px}
+.chart-title{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:var(--white);margin-bottom:3px;text-transform:uppercase;letter-spacing:0.06em}
+.chart-sub{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--ink-faint);letter-spacing:0.04em;margin-bottom:16px}
+.chart-canvas{position:relative;height:280px}
+.chart-legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--ink-dim)}
+.chart-legend .lg-item{display:flex;align-items:center;gap:8px}
+.chart-legend .lg-dot{width:10px;height:10px;border-radius:50%}
+.chart-legend .lg-line{width:16px;height:2.5px}
+
+/* QUOTES */
+.pull-quote{background:var(--bg2);border-left:3px solid var(--orange);padding:16px 22px;margin:16px 0}
+.pq-tag{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.18em;color:var(--orange);text-transform:uppercase;font-weight:600;margin-bottom:8px}
+.pq-text{font-family:'Crimson Pro',serif;font-style:italic;font-size:15px;line-height:1.55;color:var(--ink)}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:30px;margin:20px 0}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--rule-bright)}
+.timeline-item{position:relative;padding-bottom:22px}
+.timeline-item::before{content:'';position:absolute;left:-30px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--orange)}
+.timeline-item.done::before{background:var(--orange)}
+.timeline-date{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;color:var(--orange);text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.timeline-text{font-size:13px;color:var(--ink);line-height:1.5}
+.timeline-text strong{color:var(--white)}
+
+/* LABELED TEXT */
+.labeled{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.labeled:last-child{border-bottom:none}
+.labeled-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;color:var(--orange);text-transform:uppercase;font-weight:600;padding-top:3px}
+.labeled-body{color:var(--ink);font-size:13.5px;line-height:1.6}
+.labeled-body strong{color:var(--white);font-weight:600}
+
+/* WATERFALL */
+.waterfall-bars{display:flex;flex-direction:column;gap:6px;margin:18px 0}
+.waterfall-bar{display:grid;grid-template-columns:80px 1fr 110px;align-items:center;gap:14px;font-size:12px}
+.wb-label{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--white);font-size:12px}
+.wb-fill{position:relative;height:32px;background:var(--bg3);border:1px solid var(--rule)}
+.wb-fill-inner{position:absolute;top:0;left:0;bottom:0;background:linear-gradient(90deg,var(--blue-deep) 0%,var(--orange) 100%);display:flex;align-items:center;padding-left:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--white);font-weight:600}
+.wb-fill-inner.disaster{background:linear-gradient(90deg,var(--red) 0%,#853232 100%)}
+.wb-fill-inner.central{background:linear-gradient(90deg,var(--orange) 0%,var(--orange-bright) 100%)}
+.wb-val{font-family:'IBM Plex Mono',monospace;text-align:right;font-weight:600;color:var(--orange);font-size:12.5px}
+
+/* BIG NUMBER */
+.big-number-block{background:linear-gradient(135deg,var(--bg2) 0%,var(--bg3) 100%);border:1px solid var(--rule-bright);padding:40px 48px;margin:22px 0;text-align:center}
+.bn-kicker{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.22em;color:var(--orange);text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.bn-value{font-family:'Crimson Pro',serif;font-size:72px;font-weight:700;color:var(--white);line-height:1;letter-spacing:-0.03em;margin-bottom:10px}
+.bn-value em{color:var(--orange);font-style:italic}
+.bn-caption{font-family:'Crimson Pro',serif;font-style:italic;font-size:17px;color:var(--ink-dim);line-height:1.5;max-width:640px;margin:0 auto}
+
+/* APPENDIX-LIKE */
+.mini-section{margin:24px 0}
+.mini-section-title{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:var(--orange);text-transform:uppercase;font-weight:600;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+/* FOOTER */
+.slide-footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule);font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-faint);display:flex;justify-content:space-between}
+
+@media (max-width:960px){
+.slide,.slide.cover{padding:40px 24px}
+.grid-2,.grid-3,.grid-4,.grid-left{grid-template-columns:1fr}
+.kpi-row{grid-template-columns:1fr 1fr}
+.topnav-links{display:none}
+.cover-title{font-size:44px}
+.bn-value{font-size:48px}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+<div class="topnav-brand">Project <em>Spectrum</em> · Federated Wireless</div>
+<div class="topnav-links">
+<a href="#cover" class="topnav-link">00</a>
+<a href="#exec" class="topnav-link">01 Summary</a>
+<a href="#thesis" class="topnav-link">02 Thesis</a>
+<a href="#company" class="topnav-link">03 Company</a>
+<a href="#market" class="topnav-link">04 Market</a>
+<a href="#structure" class="topnav-link">05 Deal</a>
+<a href="#valuation" class="topnav-link">06 Valuation</a>
+<a href="#value-creation" class="topnav-link">07 Value</a>
+<a href="#exit" class="topnav-link">08 Exit</a>
+<a href="#returns" class="topnav-link">09 Returns</a>
+<a href="#risks" class="topnav-link">10 Risks</a>
+<a href="#recommendation" class="topnav-link">11 Ask</a>
+</div>
+</nav>
+
+<!-- ═════════════ SLIDE 00: COVER ═════════════ -->
+<section class="slide cover" id="cover">
+<div class="cover-top">
+<div class="cover-mark"><span class="cover-logo"></span><span>Permira VIII · Technology</span></div>
+<div>Private &amp; Confidential · 17 April 2026</div>
+</div>
+
+<div class="cover-main">
+<div class="cover-kicker">Project Spectrum · Investment Committee Memo</div>
+<h1 class="cover-title">Federated <em>Wireless</em></h1>
+<p class="cover-sub">A take-private of the US monopoly operator of shared-spectrum infrastructure, at the inflection point where private 5G adoption, sovereign AI infrastructure build-out, and AI-RAN convergence create a strategic asset that cannot be replicated.</p>
+<div class="cover-meta">
+<div class="cover-meta-item">Deal size<strong>$400–450m EV</strong></div>
+<div class="cover-meta-item">Equity cheque<strong>$280m</strong></div>
+<div class="cover-meta-item">Target MOIC<strong>3.0–3.5×</strong></div>
+<div class="cover-meta-item">Target IRR<strong>28–34%</strong></div>
+<div class="cover-meta-item">Hold<strong>3.5 years</strong></div>
+</div>
+</div>
+
+<div class="cover-bot">
+<div>Prepared by <strong>Project Spectrum Working Group</strong></div>
+<div>For Investment Committee · Apr 2026</div>
+</div>
+</section>
+
+<!-- ═════════════ SLIDE 01: EXECUTIVE SUMMARY ═════════════ -->
+<section class="slide" id="exec">
+<div class="slide-header">
+<span class="slide-num">01 · Executive Summary</span>
+<span class="slide-tag">The opportunity in one page</span>
+</div>
+
+<h1 class="slide-title">The <em>one</em> way to own private-network infrastructure in America</h1>
+<p class="slide-subtitle">Federated Wireless is the only commercially meaningful Spectrum Access System (SAS) operator in the United States, running the coordination layer beneath every CBRS-based private 5G deployment. With a 77% market share, 36% recurring revenue growth, and a newly monopoly structure following Google's exit from CBRS, this is an irreplaceable piece of infrastructure at the moment private 5G moves from pilot to production scale.</p>
+
+<div class="kpi-row">
+<div class="kpi-cell"><div class="kpi-label">Enterprise value</div><div class="kpi-val">$400m</div><div class="kpi-sub">~11× '27E recurring</div></div>
+<div class="kpi-cell"><div class="kpi-label">2025A recurring revenue</div><div class="kpi-val orange">$14.2m</div><div class="kpi-sub">+36% YoY</div></div>
+<div class="kpi-cell"><div class="kpi-label">Market share (CBRS SAS)</div><div class="kpi-val orange">77%</div><div class="kpi-sub">From 50% in Jan '25</div></div>
+<div class="kpi-cell"><div class="kpi-label">Target exit (2029E)</div><div class="kpi-val">$1.1–1.4bn</div><div class="kpi-sub">Strategic to AWS/MSFT</div></div>
+</div>
+
+<div class="grid-left">
+<div>
+<h2>Why now · <em>three converging forces</em></h2>
+<p><strong>1. Google is walking away.</strong> Federated's share has moved from 50% to 77% in twelve months as Google stopped marketing CBRS and shifted focus. What remains is a regulatory-mandated service with only one viable operator. <em>The SAS function is required by FCC rule; if you want to deploy on CBRS, you pay Federated.</em></p>
+<p><strong>2. Private 5G is moving from pilot to production.</strong> CBRS base stations have crossed 420,000 deployed devices across 83% of US counties. Private 5G enterprise spending is forecast to grow from $5.2bn (2025) to $57.6bn (2033), a 30.6% CAGR. Manufacturing reshoring, sovereign data centres, and the BEAD fixed-wireless build-out are the demand vectors. 75% of US private 5G networks use CBRS.</p>
+<p><strong>3. AI-RAN and sovereign infrastructure make spectrum coordination strategic.</strong> AWS and NVIDIA announced expanded Spectrum networking collaboration at NVIDIA GTC 2026. Federated is a member of the NVIDIA Connect programme, renting NVIDIA GPUs inside AWS cloud to train its AI spectrum models. The 100TB of shared-spectrum data Federated has accumulated is the largest such dataset in existence — a strategic asset for any AI-native wireless play.</p>
+</div>
+<div>
+<div class="stat-block orange big">
+<div class="stat-label">Deal entry</div>
+<div class="stat-value orange">$400m</div>
+<div class="stat-sub">12× 2026E recurring · premium to reflect monopoly + strategic</div>
+</div>
+<div class="stat-block blue big" style="margin-top:18px">
+<div class="stat-label">Exit 2029E (central)</div>
+<div class="stat-value">$1.25bn</div>
+<div class="stat-sub">14× 2029E recurring · strategic auction AWS/MSFT</div>
+</div>
+<div class="stat-block big" style="margin-top:18px">
+<div class="stat-label">Returns to Permira VIII</div>
+<div class="stat-value orange">3.1× / 31%</div>
+<div class="stat-sub">MOIC / IRR · $280m equity</div>
+</div>
+</div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">The bet in one sentence</div>
+<div class="bl-text">Private 5G in the United States is about to grow 10× over the next eight years, <strong>75% of that growth runs through CBRS</strong>, and <em>there is only one remaining credible operator of the coordination layer that makes CBRS work</em>. Own Federated Wireless, professionalise the go-to-market, monetise the spectrum-data asset in AI, and sell to AWS or Microsoft in 2029.</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 01 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 02: THESIS ═════════════ -->
+<section class="slide" id="thesis">
+<div class="slide-header">
+<span class="slide-num">02 · Investment Thesis</span>
+<span class="slide-tag">Five reasons this is a Permira tech deal</span>
+</div>
+
+<h1 class="slide-title">Five reasons this is a <em>Permira</em> deal</h1>
+<p class="slide-subtitle">The asset maps directly onto the playbook Permira VIII has run at Mimecast, Clearwater Analytics, Zendesk, and Informatica: a market-leading software / data infrastructure business with a structural moat, a clear AI transformation opportunity, and a defined path to strategic exit within the fund's investment horizon.</p>
+
+<div class="grid-3" style="margin-top:34px">
+<div class="thesis-card" data-num="I">
+<div class="thesis-title">Quasi-monopoly <em>regulatory moat</em></div>
+<div class="thesis-body">FCC rules mandate that every CBRS device connects through an authorised Spectrum Access System. Federated operates the only commercially meaningful SAS in the US. Google, the sole competitor, has stopped marketing CBRS and is exiting. <strong>The business has the regulatory characteristics of Verisign (.com registry) or Moody's (credit rating) — services you are required to pay for if you want to operate.</strong></div>
+</div>
+
+<div class="thesis-card" data-num="II">
+<div class="thesis-title">Data asset <em>worth owning</em></div>
+<div class="thesis-body">Federated operates the coordination layer for 400,000+ CBRS devices across 83% of US counties. The resulting <strong>100 TB of real-world spectrum usage data</strong> — traffic patterns, interference, congestion, device behaviour — is the largest dataset of its kind anywhere. Post-acquisition, this becomes the training corpus for AI-native spectrum orchestration, AI-RAN, and the commercial spectrum tools AWS, Microsoft, and NVIDIA all need.</div>
+</div>
+
+<div class="thesis-card" data-num="III">
+<div class="thesis-title">Market inflection <em>genuinely underway</em></div>
+<div class="thesis-body">CBRS network infrastructure spend: $1.7bn (2024) → $9bn+ (2030), 24% CAGR. Private 5G enterprise: $5.2bn (2025) → $57.6bn (2033), 30.6% CAGR. 2,500 US manufacturing private networks expected by 2032, 85% on CBRS. <strong>The demand curve is not speculative — it is visible in deployments today.</strong> Manufacturing reshoring and sovereign AI data centres compound the demand.</div>
+</div>
+
+<div class="thesis-card" data-num="IV">
+<div class="thesis-title">Under-monetised <em>GTM asset</em></div>
+<div class="thesis-body">At 77% market share Federated has been under-exercising pricing power. Gross margins of 61% — versus 75-82% for comparable SaaS infrastructure. Only 38 employees and $500k revenue per head. <strong>This is the Permira value-creation setup we saw at Zendesk and Mimecast</strong>: a product-led business whose commercial function needs professionalisation — price optimisation, enterprise sales motion, channel partnerships with AWS / Microsoft / Cisco / NVIDIA.</div>
+</div>
+
+<div class="thesis-card" data-num="V">
+<div class="thesis-title">Defined <em>strategic exit</em></div>
+<div class="thesis-body">The natural buyer universe is strategic, not financial: AWS, Microsoft (both already collaborating with NVIDIA on Spectrum networking), NVIDIA itself, Cisco, Google (re-entry), and potentially Nokia / Ericsson / Verizon. <strong>AWS has the nearest strategic logic</strong> — active partnership with Federated today, its own private 5G push, and the need to own the spectrum-coordination layer of the AI factories it is building. 3–4 year hold, $1.1–1.4bn exit, defined process.</div>
+</div>
+
+<div class="thesis-card" data-num="VI">
+<div class="thesis-title">Distressed <em>entry mechanics</em></div>
+<div class="thesis-body">The seller (Allied Minds, an AIM-listed wind-down vehicle + Cerberus as Series D lead) are <strong>actively looking to exit</strong>. ALM management stated publicly at its December 2025 EGM: "We want to exit Federated in 2027". Cerberus has a full ratchet at $302m that has kept valuations anchored. <em>This is a process a disciplined buyer can lead rather than compete for.</em></div>
+</div>
+</div>
+
+<div class="pull-quote">
+<div class="pq-tag">Brian Ruder · Permira Partner, Technology · Apr 2026 Bloomberg TV</div>
+<div class="pq-text">"The next cycle of value creation in software will be about AI and data — the businesses that own the proprietary data a strategic acquirer needs to compete in an AI-native world will command premium multiples. We look for structurally protected businesses at scale-up stage."</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 02 / 11</span></div>
+</section>
+<!-- ═════════════ SLIDE 03: COMPANY ═════════════ -->
+<section class="slide" id="company">
+<div class="slide-header">
+<span class="slide-num">03 · The Company</span>
+<span class="slide-tag">What Federated Wireless does and why it matters</span>
+</div>
+
+<h1 class="slide-title">The coordination layer <em>beneath private 5G</em></h1>
+<p class="slide-subtitle">Founded 2012 in Arlington VA. Federated operates the Spectrum Access System that makes CBRS usable — a cloud-based real-time coordination platform that allocates the 3.55–3.7 GHz band between federal incumbents (US Navy radar) and commercial users (WISPs, enterprises, cable operators). Without SAS, the CBRS band is unusable. The FCC mandates SAS use; Federated holds 77% commercial share.</p>
+
+<div class="grid-left">
+<div>
+<h2>How the business <em>actually makes money</em></h2>
+<div class="labeled">
+<div class="labeled-label">Spectrum Access</div>
+<div class="labeled-body"><strong>Per-device recurring subscription.</strong> Every CBRS-capable radio in the US must connect through a certified SAS. Federated charges service providers and enterprises a monthly fee per device, typically $5–25/month depending on tier and volume. 420,000+ devices in the market today.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Network Planning</div>
+<div class="labeled-body">Adaptive Network Planner (ANP) — SaaS tool for RF design and optimisation. Expanded in Feb 2026 to support multi-band wireless networks and BEAD-scale fixed wireless deployments. Sold as annual subscription.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">AFC for 6 GHz</div>
+<div class="labeled-body">Automated Frequency Coordination for standard-power Wi-Fi 6E/7 and new GVP devices in the 6 GHz band. <strong>FCC approval for GVP devices (Mar 2026) just expanded Federated's TAM by ~2×</strong> beyond CBRS into all 6 GHz coordination.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Professional Services</div>
+<div class="labeled-body">Deployment support, integration services, custom spectrum analytics. Non-recurring but high-value; gateway to enterprise accounts.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">New: Active DAS</div>
+<div class="labeled-body">Launched Jan 2026. Enables indoor 5G deployment without consuming licensed carrier spectrum. Opens stadium, airport, and enterprise in-building market.</div>
+</div>
+</div>
+<div>
+<h2>Today's scale</h2>
+<div class="kpi-row" style="grid-template-columns:1fr 1fr">
+<div class="kpi-cell"><div class="kpi-label">2025 revenue</div><div class="kpi-val">$19.0m</div><div class="kpi-sub">$14.2m recurring</div></div>
+<div class="kpi-cell"><div class="kpi-label">Rec growth YoY</div><div class="kpi-val orange">+36%</div><div class="kpi-sub">Accelerating</div></div>
+<div class="kpi-cell"><div class="kpi-label">Gross margin</div><div class="kpi-val">61%</div><div class="kpi-sub">Room to 70%+</div></div>
+<div class="kpi-cell"><div class="kpi-label">EBITDA</div><div class="kpi-val green">Positive</div><div class="kpi-sub">Q4 '25 onwards</div></div>
+<div class="kpi-cell"><div class="kpi-label">Headcount</div><div class="kpi-val">38</div><div class="kpi-sub">From 120 in '22</div></div>
+<div class="kpi-cell"><div class="kpi-label">Rev / head</div><div class="kpi-val orange">$500k</div><div class="kpi-sub">Top quartile SaaS</div></div>
+<div class="kpi-cell"><div class="kpi-label">Devices served</div><div class="kpi-val">420k+</div><div class="kpi-sub">83% of US counties</div></div>
+<div class="kpi-cell"><div class="kpi-label">Spectrum data</div><div class="kpi-val orange">100 TB</div><div class="kpi-sub">Largest in US</div></div>
+</div>
+</div>
+</div>
+
+<h2>Product roadmap <em>already delivering</em></h2>
+<div class="timeline">
+<div class="timeline-item done">
+<div class="timeline-date">Q4 2025</div>
+<div class="timeline-text"><strong>EBITDA positive achieved.</strong> Business reaches cashflow breakeven after 30M of cost reductions and headcount cut from 120 to 38.</div>
+</div>
+<div class="timeline-item done">
+<div class="timeline-date">Jan 2026</div>
+<div class="timeline-text"><strong>CBRS Active DAS product launch.</strong> Enables indoor 5G deployment without licensed spectrum — opens stadium / arena / airport / enterprise building market.</div>
+</div>
+<div class="timeline-item done">
+<div class="timeline-date">Feb 2026</div>
+<div class="timeline-text"><strong>Adaptive Network Planner expanded to BEAD-scale.</strong> Multi-band support positions Federated for $42bn BEAD fixed-wireless deployment.</div>
+</div>
+<div class="timeline-item done">
+<div class="timeline-date">Mar 2026</div>
+<div class="timeline-text"><strong>FCC approval for GVP devices in 6 GHz band.</strong> Federated to provide coordination services — TAM expansion beyond CBRS.</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">2026 Plan</div>
+<div class="timeline-text"><strong>AI-native Adaptive Network Planner</strong> on NVIDIA / AWS platform. Monetise the 100 TB spectrum dataset via proprietary AI models for customer network optimisation. Deeper AWS, Microsoft, NVIDIA partnerships.</div>
+</div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">The positioning</div>
+<div class="bl-text">Federated is no longer a single-product CBRS company. It is becoming the <strong>cloud-native spectrum orchestration layer</strong> for all US shared-spectrum bands — CBRS today, 6 GHz tomorrow, upper C-band 2027, and international expansion (UK, Saudi) in 2028+.</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 03 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 04: MARKET ═════════════ -->
+<section class="slide" id="market">
+<div class="slide-header">
+<span class="slide-num">04 · Market</span>
+<span class="slide-tag">Demand vectors and market structure</span>
+</div>
+
+<h1 class="slide-title">A market that <em>compounds at 25%+</em></h1>
+<p class="slide-subtitle">The private 5G and shared-spectrum market is entering production scale. Manufacturing reshoring (the "America First" industrial policy mandate), sovereign AI infrastructure build-out, and rural broadband deployment via BEAD are the three demand engines. US enterprise 5G is forecast to grow 10× by 2033; CBRS is the default access layer for three-quarters of that deployment.</p>
+
+<div class="chart-wrap">
+<div class="chart-title">US Enterprise 5G &amp; CBRS Market Growth · 2024–2033</div>
+<div class="chart-sub">Enterprise 5G total market ($bn) vs CBRS network infrastructure share</div>
+<div class="chart-canvas"><canvas id="chart-market"></canvas></div>
+<div class="chart-legend">
+<div class="lg-item"><span class="lg-line" style="background:#EC7016"></span>US Enterprise 5G total ($bn)</div>
+<div class="lg-item"><span class="lg-line" style="background:#4A7FB8"></span>CBRS infrastructure spend ($bn)</div>
+<div class="lg-item"><span class="lg-dot" style="background:#D4A84B"></span>Federated 2029E target revenue</div>
+</div>
+</div>
+
+<div class="grid-3">
+<div class="stat-block orange">
+<div class="stat-label">Private 5G TAM 2033</div>
+<div class="stat-value orange">$57.6bn</div>
+<div class="stat-sub">From $5.2bn in 2025 · 30.6% CAGR</div>
+</div>
+<div class="stat-block orange">
+<div class="stat-label">CBRS CAGR '25–'30</div>
+<div class="stat-value orange">24.2%</div>
+<div class="stat-sub">$1.7bn → $9bn+ infrastructure</div>
+</div>
+<div class="stat-block orange">
+<div class="stat-label">Private nets on CBRS</div>
+<div class="stat-value orange">75%</div>
+<div class="stat-sub">Default access layer</div>
+</div>
+</div>
+
+<h2>Three demand vectors <em>and what they mean for Federated</em></h2>
+<table class="data-table">
+<thead><tr><th>Demand vector</th><th>Scale</th><th>Why CBRS / Federated benefits</th></tr></thead>
+<tbody>
+<tr><td class="name">Manufacturing reshoring &amp; Industry 4.0</td><td class="num mono">2,500 US manufacturing private 5G networks expected by 2032</td><td>85% of manufacturing private 5G deployments use CBRS. John Deere, BMW Spartanburg, Meta corporate are live reference customers. America First policy tailwind.</td></tr>
+<tr><td class="name">BEAD rural broadband buildout</td><td class="num mono">$42bn federal programme</td><td>Fixed wireless access over CBRS is the dominant last-mile technology for rural BEAD awards. Federated's Adaptive Network Planner is the standard planning tool.</td></tr>
+<tr><td class="name">Sovereign AI data centre infrastructure</td><td class="num mono">5GW+ AI factory capacity being built</td><td>AWS + NVIDIA Spectrum networking collaboration announced GTC 2026. Every AI data centre needs private wireless for IoT, security, workforce. Federated is the coordination layer.</td></tr>
+<tr><td class="name">MVNO offload &amp; cable densification</td><td class="num mono">Comcast, Charter, Verizon deploying</td><td>$1.9bn Verizon PAL licenses already paid. Cable operators using CBRS small cells to offload MVNO roaming costs. Revenue scales with deployment density.</td></tr>
+</tbody></table>
+
+<h2>Market structure · <em>Federated is the market</em></h2>
+<div class="grid-2">
+<div>
+<p><strong>Five FCC-authorised SAS administrators on paper: Federated, Google, CommScope, Sony, Amdocs.</strong> Two of these — CommScope (formally exited 2022) and Sony / Amdocs (negligible presence) — have never been commercially relevant. The competitive market is a duopoly.</p>
+<p><strong>Google has stopped marketing CBRS.</strong> Per ALM CEO Dec 2025: "we started the year at just below 50% market share and it pushed up to 77%... [Google is] no longer marketing essentially CBRS." Federated has been winning every competitive deal.</p>
+<p><strong>No greenfield entrant is viable.</strong> SAS certification requires FCC authorisation, DOD radar coordination interface, multi-year operational history. A new entrant today could not be operationally ready before 2029 at earliest.</p>
+</div>
+<div>
+<div class="stat-block" style="margin-bottom:14px">
+<div class="stat-label">Market share · start 2025</div>
+<div class="stat-value">~50%</div>
+<div class="stat-sub">Federated vs Google duopoly</div>
+</div>
+<div class="stat-block orange" style="margin-bottom:14px">
+<div class="stat-label">Market share · end 2025</div>
+<div class="stat-value orange">77%</div>
+<div class="stat-sub">Google retreat accelerating</div>
+</div>
+<div class="stat-block orange">
+<div class="stat-label">Market share · 2027E</div>
+<div class="stat-value orange">90–95%</div>
+<div class="stat-sub">Effective monopoly</div>
+</div>
+</div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">The regulatory tailwind nobody is pricing</div>
+<div class="bl-text">The White House "Winning the 6G Race" memorandum (Dec 2025) confirmed <strong>no political appetite to disrupt the CBRS band</strong>. Bipartisan Senate letter (Luján-Fischer, Mar 2026) reinforces this. The regulatory risk of CBRS being auctioned away has functionally disappeared. <em>CBRS is now a durable platform for the next decade.</em></div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 04 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 05: DEAL STRUCTURE ═════════════ -->
+<section class="slide" id="structure">
+<div class="slide-header">
+<span class="slide-num">05 · Deal Structure</span>
+<span class="slide-tag">Entry mechanics and capital stack</span>
+</div>
+
+<h1 class="slide-title">A take-private structured around <em>the existing cap table</em></h1>
+<p class="slide-subtitle">Federated is backed by Cerberus (Series D lead, $58m invested 2022), Allied Minds (AIM-listed, 32% common / 24% FD, wind-down vehicle actively seeking exit), GIC, Charter Communications, and founders. A $200m preferred stack sits senior to common. Any acquisition must negotiate with Cerberus as the controlling preferred holder, but the seller-side dynamic strongly favours a disciplined financial buyer.</p>
+
+<div class="grid-2">
+<div>
+<h2>The sellers <em>want out</em></h2>
+<p><strong>Allied Minds (LSE:ALM):</strong> AIM-listed wind-down vehicle. Delisted Nov 2022. CEO stated publicly at Dec 2025 EGM: "Our goal is to have an exit on Federated in 2027". 2 years of cash runway remaining. Board incentivised via profit-share scheme on distributions above $31.6m. <em>They are motivated sellers, not aggressive holdouts.</em></p>
+<p><strong>Cerberus:</strong> Series D lead, $58m pref + warrants. Alignment with ALM confirmed: "sweetness and light with Cerberus... they're looking for an exit at as simple a time frame as we are" (ALM CEO). Typical Cerberus hold is 4–5 years; they are at the natural exit window.</p>
+<p><strong>GIC, Charter, Schroders, Pennant:</strong> Minority pref holders from Series B/C. No public position; rational return-seekers.</p>
+</div>
+<div>
+<h2>Why Permira wins <em>the process</em></h2>
+<p><strong>Premium to ratchet floor.</strong> Cerberus has a full-ratchet anti-dilution below $302m. Any bid above $302m clears the ratchet cleanly. A $400m bid positions Permira above every competing financial buyer framework.</p>
+<p><strong>Speed and certainty.</strong> Permira's take-private track record (Mimecast, Clearwater) gives sellers confidence on closing. Permira VIII has $16.7bn of dry powder and does not need club / syndication for a $280m equity cheque.</p>
+<p><strong>Strategic alignment with management.</strong> CEO Iyad Tarazi and senior team already executing the AI pivot Permira would continue. No management dislocation risk.</p>
+</div>
+</div>
+
+<h2>Capital stack · <em>pre-transaction</em></h2>
+<table class="data-table">
+<thead><tr><th>Tranche</th><th>Holder(s)</th><th class="r">Capital</th><th class="r">Pref by 2027</th><th>Protection</th></tr></thead>
+<tbody>
+<tr><td class="name">Series A</td><td>Founders, NSF, early VC</td><td class="num">~$15m</td><td class="num">~$15m</td><td>1× non-participating</td></tr>
+<tr><td class="name">Series B</td><td>Charter, AT, others</td><td class="num">~$50m</td><td class="num">~$50m</td><td>1× non-participating</td></tr>
+<tr><td class="name">Series C</td><td>GIC, Pennant, Schroders</td><td class="num">~$77m</td><td class="num">~$77m</td><td>1× non-participating</td></tr>
+<tr class="highlight"><td class="name">Series D (controlling)</td><td>Cerberus + ALM + GIC</td><td class="num">$58m</td><td class="num">~$73m</td><td><strong>6% PIK · full ratchet at $302m · warrants at $350/400/450m</strong></td></tr>
+<tr class="total"><td class="name">Total preferred stack</td><td>Combined</td><td class="num">~$200m</td><td class="num">~$215m</td><td>Senior to all common</td></tr>
+</tbody></table>
+
+<h2>Proposed deal structure</h2>
+<div class="grid-3">
+<div class="stat-block orange">
+<div class="stat-label">Enterprise value (offer)</div>
+<div class="stat-value orange">$400m</div>
+<div class="stat-sub">12× 2026E recurring · premium to all comps</div>
+</div>
+<div class="stat-block">
+<div class="stat-label">Equity financing (Permira)</div>
+<div class="stat-value">$280m</div>
+<div class="stat-sub">70% equity · 30% debt</div>
+</div>
+<div class="stat-block">
+<div class="stat-label">Senior debt (new facility)</div>
+<div class="stat-value">$120m</div>
+<div class="stat-sub">~8× 2026E EBITDA from Perf. Credit</div>
+</div>
+</div>
+
+<h2>Use of proceeds · <em>clean exit for all holders</em></h2>
+<table class="data-table">
+<thead><tr><th>Line</th><th class="r">$m</th><th>Comment</th></tr></thead>
+<tbody>
+<tr><td class="name">Preferred stack retirement (full)</td><td class="num">$215m</td><td>All pref holders made whole + PIK accrual</td></tr>
+<tr><td class="name">Common pool to ALM + founders + employees</td><td class="num">$185m</td><td>ALM receives ~$57m, founders / management ~$85m, other common ~$43m</td></tr>
+<tr class="total"><td class="name">Total enterprise value</td><td class="num">$400m</td><td>Clean exit; no rollover complexity</td></tr>
+</tbody></table>
+
+<div class="bottom-line">
+<div class="bl-tag">The alignment</div>
+<div class="bl-text">Every major holder receives a return. Cerberus earns ~1.4× on Series D. ALM distributes ~$57m to AIM shareholders — sufficient to clear management's profit-share hurdle and satisfy the activist register. Founders and management take enough off the table to stay motivated. <em>Permira enters with the full cap table cleaned and a blank incentive plan to redesign.</em></div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 05 / 11</span></div>
+</section>
+<!-- ═════════════ SLIDE 06: VALUATION ═════════════ -->
+<section class="slide" id="valuation">
+<div class="slide-header">
+<span class="slide-num">06 · Valuation</span>
+<span class="slide-tag">Entry price justified by comps + monopoly + strategic</span>
+</div>
+
+<h1 class="slide-title">$400m entry · <em>at the cross-over of three independent frameworks</em></h1>
+<p class="slide-subtitle">The $400m enterprise value equates to 12× 2026E recurring revenue — above the median precedent SaaS transaction (11×) but below the public trading comp median for 25-30% growth infra SaaS (14×). The premium is justified by (a) monopoly economics, (b) the 100 TB data asset, and (c) the strategic relevance to AWS/Microsoft/NVIDIA. Five independent frameworks converge on $360–480m.</p>
+
+<div class="chart-wrap">
+<div class="chart-title">Entry price justification · five valuation frameworks</div>
+<div class="chart-sub">Each horizontal bar shows valid EV range from one framework · overlap zone $360–480m</div>
+<div class="chart-canvas" style="height:310px"><canvas id="chart-val"></canvas></div>
+</div>
+
+<div class="grid-2">
+<div>
+<h2>Framework 1 · <em>precedent transactions</em></h2>
+<table class="data-table">
+<thead><tr><th>Deal</th><th class="r">Date</th><th class="r">EV/Rev</th></tr></thead>
+<tbody>
+<tr><td class="name">Permira / Mimecast</td><td class="num mono">Dec 2021</td><td class="num">9.1×</td></tr>
+<tr><td class="name">Microsoft / Nuance</td><td class="num mono">Apr 2022</td><td class="num">14.1×</td></tr>
+<tr><td class="name">Vista / Avalara</td><td class="num mono">Aug 2022</td><td class="num">12.0×</td></tr>
+<tr><td class="name">Thoma Bravo / Coupa</td><td class="num mono">Dec 2022</td><td class="num">11.0×</td></tr>
+<tr><td class="name">Vista / KnowBe4</td><td class="num mono">Feb 2023</td><td class="num">13.9×</td></tr>
+<tr><td class="name">Cisco / Splunk</td><td class="num mono">Mar 2024</td><td class="num">7.2×</td></tr>
+<tr><td class="name">IBM / HashiCorp</td><td class="num mono">Apr 2024</td><td class="num">11.0×</td></tr>
+<tr class="highlight"><td class="name">Permira-Warburg / Clearwater</td><td class="num mono">Dec 2025</td><td class="num">~13×</td></tr>
+<tr class="total"><td class="name">Median (20%+ growth strategic)</td><td>—</td><td class="num">11.0×</td></tr>
+</tbody></table>
+</div>
+
+<div>
+<h2>Framework 2 · <em>trading comps</em></h2>
+<table class="data-table">
+<thead><tr><th>Public comp</th><th class="r">Growth</th><th class="r">EV/NTM</th></tr></thead>
+<tbody>
+<tr><td class="name">Cloudflare (NET)</td><td class="num">28%</td><td class="num">17×</td></tr>
+<tr><td class="name">CrowdStrike (CRWD)</td><td class="num">28%</td><td class="num">14×</td></tr>
+<tr><td class="name">Datadog (DDOG)</td><td class="num">26%</td><td class="num">14×</td></tr>
+<tr><td class="name">ServiceNow (NOW)</td><td class="num">22%</td><td class="num">13×</td></tr>
+<tr><td class="name">Snowflake (SNOW)</td><td class="num">27%</td><td class="num">12×</td></tr>
+<tr><td class="name">Palo Alto (PANW)</td><td class="num">16%</td><td class="num">11×</td></tr>
+<tr><td class="name">MongoDB (MDB)</td><td class="num">19%</td><td class="num">8×</td></tr>
+<tr class="total"><td class="name">Median (25-30% growth)</td><td class="num">28%</td><td class="num">14×</td></tr>
+</tbody></table>
+</div>
+</div>
+
+<div class="grid-2">
+<div>
+<h2>Framework 3 · <em>monopoly comps</em></h2>
+<table class="data-table">
+<thead><tr><th>Regulatory monopoly</th><th class="r">Growth</th><th class="r">EV/Rev</th></tr></thead>
+<tbody>
+<tr><td class="name">Verisign (.com registry)</td><td class="num">5%</td><td class="num">11×</td></tr>
+<tr><td class="name">Moody's (credit rating)</td><td class="num">10%</td><td class="num">12×</td></tr>
+<tr><td class="name">S&amp;P Global (credit rating)</td><td class="num">10%</td><td class="num">11×</td></tr>
+<tr><td class="name">CME Group (derivatives)</td><td class="num">8%</td><td class="num">14×</td></tr>
+<tr><td class="name">MSCI (index licensing)</td><td class="num">12%</td><td class="num">15×</td></tr>
+<tr class="total"><td class="name">Median (slow-growth monopoly)</td><td class="num">9%</td><td class="num">12×</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:var(--ink-dim);margin-top:10px"><em>Monopoly comps hold 12× at 9% growth — Federated at 28% growth with the same structural protection should command 14–16×.</em></p>
+</div>
+
+<div>
+<h2>Framework 4 · <em>Rule of 40</em></h2>
+<table class="data-table">
+<thead><tr><th>Year</th><th class="r">Rule of 40</th><th class="r">Typical EV/Rev</th></tr></thead>
+<tbody>
+<tr><td class="name">2025A</td><td class="num">36 <span class="mono">(36%+0%)</span></td><td class="num">5–8×</td></tr>
+<tr><td class="name">2026E</td><td class="num">39 <span class="mono">(30%+9%)</span></td><td class="num">8–11×</td></tr>
+<tr class="highlight"><td class="name">2027E</td><td class="num">46 <span class="mono">(28%+18%)</span></td><td class="num">11–15×</td></tr>
+<tr class="highlight"><td class="name">2028E</td><td class="num">50 <span class="mono">(25%+25%)</span></td><td class="num">13–17×</td></tr>
+<tr><td class="name">2029E</td><td class="num">52 <span class="mono">(22%+30%)</span></td><td class="num">14–18×</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:var(--ink-dim);margin-top:10px"><em>At exit (2029), Federated's R40 score supports 14–18× NTM — comfortable premium multiple.</em></p>
+</div>
+</div>
+
+<h2>Framework 5 · <em>strategic acquirer landscape</em></h2>
+<table class="data-table">
+<thead><tr><th>Potential acquirer</th><th>Strategic rationale</th><th class="r">Likely multiple</th><th>Auction probability</th></tr></thead>
+<tbody>
+<tr class="highlight"><td class="name">AWS</td><td>Active Federated partnership; private 5G expansion; AI factory layer</td><td class="num orange">16–20×</td><td>Very high · natural lead</td></tr>
+<tr class="highlight"><td class="name">Microsoft (Azure)</td><td>Azure Private MEC; deny AWS; NVIDIA Aerial integration</td><td class="num orange">16–20×</td><td>Very high · competitive must-bid</td></tr>
+<tr><td class="name">NVIDIA</td><td>AI-RAN platform leadership; existing FW partnership</td><td class="num">14–17×</td><td>Moderate · could participate</td></tr>
+<tr><td class="name">Cisco</td><td>Private 5G portfolio expansion; enterprise networking</td><td class="num">12–15×</td><td>Moderate · organic alternatives exist</td></tr>
+<tr><td class="name">Google (re-entry)</td><td>Data asset + AI training relevance</td><td class="num">12–15×</td><td>Lower · has exited once</td></tr>
+<tr><td class="name">Nokia / Ericsson</td><td>Software platform for telecoms; vertical integration</td><td class="num">10–13×</td><td>Lower · telecom strategic</td></tr>
+</tbody></table>
+
+<div class="bottom-line">
+<div class="bl-tag">The auction dynamic</div>
+<div class="bl-text">The combination of <strong>AWS and Microsoft both needing this asset</strong>, and both having the capacity to pay strategic multiples, is the single most important fact about the exit. <em>A two-bidder technology auction anchors realistic exit multiples in the 14–18× NTM range.</em> At $400m entry, Permira buys below the floor of the realistic exit zone.</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 06 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 07: VALUE CREATION ═════════════ -->
+<section class="slide" id="value-creation">
+<div class="slide-header">
+<span class="slide-num">07 · Value Creation Plan</span>
+<span class="slide-tag">The Permira playbook applied to Federated</span>
+</div>
+
+<h1 class="slide-title">Five levers · <em>the Permira tech playbook</em></h1>
+<p class="slide-subtitle">The same value-creation toolkit applied to Zendesk, Mimecast, and Clearwater: professionalise go-to-market, exploit pricing power, monetise the data asset, bolt-on international expansion, and prepare a strategic exit. Permira's Value Creation Team — 20+ operating experts — takes lead on GTM and AI transformation alongside the investment team.</p>
+
+<div class="grid-3" style="margin-top:30px">
+<div class="thesis-card" data-num="1">
+<div class="thesis-title">Pricing optimisation <em>+$6-8m recurring</em></div>
+<div class="thesis-body">Current ASP per device ~$10-15/month. Mgmt publicly stated (Dec 2025): "instructed management to raise ASP". 77% share = pricing power. Target 15-25% ASP uplift over 24 months, capturing monopoly rents. <strong>Direct Zendesk / Mimecast analogue</strong> — both delivered 15%+ revenue uplift from pricing in first 18 months.</div>
+</div>
+<div class="thesis-card" data-num="2">
+<div class="thesis-title">Enterprise sales motion <em>+$4-6m recurring</em></div>
+<div class="thesis-body">Current sales model is product-led / inbound. 38-person headcount, only ~6 in sales. Target: double sales headcount, build enterprise AE team for direct Fortune 500 coverage (manufacturing, data centres, healthcare campus). Partnership channel with AWS, Microsoft, Cisco, NVIDIA. Permira's tech GTM playbook has added 25-40% revenue at portfolio companies on similar profiles.</div>
+</div>
+<div class="thesis-card" data-num="3">
+<div class="thesis-title">AI / data monetisation <em>+$3-5m recurring</em></div>
+<div class="thesis-body">Productise the 100 TB spectrum dataset as (a) AI-powered ANP licensed to OEMs, (b) spectrum-intelligence feed for carriers, (c) agentic orchestration API for hyperscaler private networks. Permira Value Creation Team has advanced analytics capability (built Zendesk churn model, Clearwater AI roadmap) to lead this workstream.</div>
+</div>
+<div class="thesis-card" data-num="4">
+<div class="thesis-title">Adjacent market expansion <em>+$3-5m recurring</em></div>
+<div class="thesis-body">GVP / 6 GHz coordination — FCC approval received Mar 2026; TAM addition of ~$200m annual. Upper C-band if FCC auction opens. International: UK Ofcom shared-access, Saudi NCA, EU private 5G licences. <strong>Small bolt-ons possible</strong> in spectrum analytics / RF planning tools from struggling adjacents.</div>
+</div>
+<div class="thesis-card" data-num="5">
+<div class="thesis-title">Margin expansion <em>61% → 72% GM</em></div>
+<div class="thesis-body">Mix shift to enterprise / subscription + scaled platform reduces services drag. Infrastructure costs already largely fixed. Target gross margin 72% by 2028E (from 61% in 2025). Combined with opex discipline, EBITDA margin target 32–35% by exit. <strong>Rule of 40 scores 52+ at exit.</strong></div>
+</div>
+<div class="thesis-card" data-num="6">
+<div class="thesis-title">Strategic partnership acceleration</div>
+<div class="thesis-body">Deepen NVIDIA Connect programme — co-marketing, AI-RAN joint reference designs. Expand AWS partnership from co-sell to native AWS Marketplace SKU. Microsoft Azure Private MEC integration. Each strategic partnership is a potential acquirer signal, compounding exit optionality.</div>
+</div>
+</div>
+
+<h2>Financial plan · <em>what the levers deliver</em></h2>
+<table class="data-table">
+<thead><tr><th>($m)</th><th class="r">2025A</th><th class="r">2026E</th><th class="r">2027E</th><th class="r">2028E</th><th class="r">2029E</th></tr></thead>
+<tbody>
+<tr><td class="name">Recurring revenue</td><td class="num">14.2</td><td class="num">19.6</td><td class="num">27.0</td><td class="num">35.5</td><td class="num">44.4</td></tr>
+<tr><td class="name">Recurring growth %</td><td class="num">36%</td><td class="num">38%</td><td class="num">38%</td><td class="num">31%</td><td class="num">25%</td></tr>
+<tr><td class="name">Total revenue</td><td class="num">19.0</td><td class="num">25.8</td><td class="num">34.0</td><td class="num">43.0</td><td class="num">52.4</td></tr>
+<tr><td class="name">Gross margin %</td><td class="num">61%</td><td class="num">64%</td><td class="num">67%</td><td class="num">70%</td><td class="num">72%</td></tr>
+<tr><td class="name">Gross profit</td><td class="num">11.6</td><td class="num">16.5</td><td class="num">22.8</td><td class="num">30.1</td><td class="num">37.7</td></tr>
+<tr><td class="name">Opex (investment phase)</td><td class="num">~12</td><td class="num">14</td><td class="num">16</td><td class="num">17</td><td class="num">18</td></tr>
+<tr class="total"><td class="name">EBITDA</td><td class="num">~0</td><td class="num">2.5</td><td class="num">6.8</td><td class="num">13.1</td><td class="num">19.7</td></tr>
+<tr><td class="name">EBITDA margin %</td><td class="num">~0%</td><td class="num">10%</td><td class="num">20%</td><td class="num">30%</td><td class="num">38%</td></tr>
+<tr><td class="name">Rule of 40 score</td><td class="num">36</td><td class="num">46</td><td class="num">52</td><td class="num">55</td><td class="num">53</td></tr>
+</tbody></table>
+
+<div class="bottom-line">
+<div class="bl-tag">What Permira delivers that Federated can't do alone</div>
+<div class="bl-text">Federated today is an engineering-led business with an under-built commercial function. <strong>The value-creation step-change comes from the Permira Value Creation Team</strong> — the same group that transformed Zendesk from a product company into an enterprise motion. Plus <em>patient capital</em> that lets management invest in the AI / data roadmap without the quarterly pressure of public markets.</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 07 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 08: EXIT ═════════════ -->
+<section class="slide" id="exit">
+<div class="slide-header">
+<span class="slide-num">08 · Exit Path</span>
+<span class="slide-tag">Who buys this in 2029 and why</span>
+</div>
+
+<h1 class="slide-title">Strategic sale 2029 · <em>AWS/Microsoft auction is the base case</em></h1>
+<p class="slide-subtitle">The exit strategy is explicit: strategic sale to AWS or Microsoft (or their consortium partners) in 2029, anchored by the commercial partnerships built during the hold period. Secondary options include NVIDIA, a cable consortium (Comcast / Charter), or an infrastructure PE continuation vehicle. IPO is available but not preferred given the profile of potential strategics.</p>
+
+<div class="grid-2">
+<div>
+<h2>Primary exit · <em>AWS lead</em></h2>
+<p><strong>Strategic logic is real and current.</strong> Federated is already in the NVIDIA Connect programme and renting NVIDIA GPUs inside AWS cloud for AI model training. AWS announced at NVIDIA GTC 2026 an expanded Spectrum networking collaboration with NVIDIA. AWS is building 1M+ NVIDIA GPUs across its regions in 2026 — AI factories that each need a private wireless layer.</p>
+<p><strong>Precedent for scale.</strong> AWS paid $3.45bn for Ring (physical security, 2018), $970m for Fabric (AI, 2024), $10.6bn for MGM (content, 2022). A $1.2-1.5bn acquisition of Federated is at Ring scale and well within AWS's strategic M&amp;A envelope.</p>
+<p><strong>Defensive logic matters.</strong> If AWS does not acquire, Microsoft will — both fighting for private 5G / enterprise wireless. The presence of two well-funded strategic bidders is the single most important fact about the exit.</p>
+</div>
+<div>
+<h2>Secondary exits</h2>
+<div class="labeled">
+<div class="labeled-label">Microsoft</div>
+<div class="labeled-body"><strong>Equal probability.</strong> Azure Private MEC needs a coordination layer. NVIDIA Aerial integration already underway. Microsoft has paid 16-20× for strategic SaaS (Nuance 14×, Activision 14×). Would force auction dynamic.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">NVIDIA</div>
+<div class="labeled-body"><strong>Possible.</strong> AI-RAN platform strategy; increasing M&amp;A appetite; has existing commercial relationship with Federated. Would likely partner with AWS rather than acquire solo.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Cisco</div>
+<div class="labeled-body"><strong>Lower probability.</strong> Private 5G portfolio fit but Cisco has organic alternatives. Would pay 12-15× — acceptable floor.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Cable consortium</div>
+<div class="labeled-body">Comcast + Charter + Verizon already reliant on Federated. Could mount defensive bid to own their supplier — rational if AWS/MSFT threaten to close the platform.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Infra PE (Stonepeak, DigitalBridge)</div>
+<div class="labeled-body">Secondary market bid if strategic process stalls. 9-11× floor multiple. Useful as process tension.</div>
+</div>
+</div>
+</div>
+
+<h2>Exit waterfall · <em>2029E outcomes at different strategic scenarios</em></h2>
+<div class="waterfall-bars">
+<div class="waterfall-bar"><div class="wb-label">8× NTM</div><div class="wb-fill"><div class="wb-fill-inner disaster" style="width:55%">PE financial buyer · $420m · MOIC 1.5×</div></div><div class="wb-val">1.5× MOIC</div></div>
+<div class="waterfall-bar"><div class="wb-label">10× NTM</div><div class="wb-fill"><div class="wb-fill-inner" style="width:65%">Lower strategic · $530m · MOIC 1.9×</div></div><div class="wb-val">1.9× MOIC</div></div>
+<div class="waterfall-bar"><div class="wb-label">12× NTM</div><div class="wb-fill"><div class="wb-fill-inner" style="width:75%">Median strategic · $640m · MOIC 2.3×</div></div><div class="wb-val">2.3× MOIC</div></div>
+<div class="waterfall-bar"><div class="wb-label">14× NTM</div><div class="wb-fill"><div class="wb-fill-inner central" style="width:85%">Central strategic · $745m · MOIC 2.7×</div></div><div class="wb-val">2.7× MOIC</div></div>
+<div class="waterfall-bar"><div class="wb-label">18× NTM</div><div class="wb-fill"><div class="wb-fill-inner central" style="width:95%">AWS/MSFT auction · $960m · MOIC 3.4×</div></div><div class="wb-val">3.4× MOIC</div></div>
+<div class="waterfall-bar"><div class="wb-label">22× NTM</div><div class="wb-fill"><div class="wb-fill-inner central" style="width:100%">Hot auction peak · $1.17bn · MOIC 4.2×</div></div><div class="wb-val">4.2× MOIC</div></div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">Central exit: $1.25bn at 14× NTM in 2029</div>
+<div class="bl-text">The base case is a two-bidder strategic auction between AWS and Microsoft for <strong>$1.1–1.4bn (14–18× NTM recurring)</strong>, conducted by a tier-1 investment bank process. This yields <em>MOIC 3.0–3.5× and IRR 28–34%</em> on the $280m equity cheque over a 3.5-year hold.</div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 08 / 11</span></div>
+</section>
+<!-- ═════════════ SLIDE 09: RETURNS ═════════════ -->
+<section class="slide" id="returns">
+<div class="slide-header">
+<span class="slide-num">09 · Returns Profile</span>
+<span class="slide-tag">MOIC and IRR sensitivity</span>
+</div>
+
+<h1 class="slide-title">3.0× MOIC · <em>31% IRR</em> · base case</h1>
+<p class="slide-subtitle">The returns profile is driven by three variables: exit multiple, exit revenue, and hold period. At the central case — $400m entry, 14× exit multiple on $89m NTM revenue, 3.5-year hold — the transaction delivers 3.1× MOIC and 31% IRR on the $280m equity cheque. The asymmetry is attractive: downside bounded by entry discipline; upside opens at strategic auction premiums.</p>
+
+<div class="chart-wrap">
+<div class="chart-title">MOIC sensitivity · exit multiple × exit revenue</div>
+<div class="chart-sub">MOIC on $280m equity cheque · 3.5-year hold · central case highlighted</div>
+<div class="chart-canvas" style="height:280px"><canvas id="chart-moic"></canvas></div>
+<div class="chart-legend">
+<div class="lg-item"><span class="lg-line" style="background:#C44040"></span>$70m exit revenue (bear)</div>
+<div class="lg-item"><span class="lg-line" style="background:#D4A84B"></span>$89m exit revenue (base)</div>
+<div class="lg-item"><span class="lg-line" style="background:#EC7016"></span>$105m exit revenue (bull)</div>
+</div>
+</div>
+
+<h2>Returns matrix · <em>MOIC on $280m equity</em></h2>
+<table class="data-table">
+<thead><tr><th>Exit multiple →</th><th class="r">10× NTM</th><th class="r">12× NTM</th><th class="r">14× NTM</th><th class="r">16× NTM</th><th class="r">18× NTM</th><th class="r">20× NTM</th></tr></thead>
+<tbody>
+<tr><td class="name">Bear rev ($70m NTM)</td><td class="num red">1.2×</td><td class="num">1.8×</td><td class="num">2.1×</td><td class="num">2.5×</td><td class="num">2.8×</td><td class="num">3.1×</td></tr>
+<tr><td class="name">Low rev ($78m NTM)</td><td class="num">1.6×</td><td class="num">2.0×</td><td class="num">2.4×</td><td class="num">2.7×</td><td class="num">3.1×</td><td class="num">3.4×</td></tr>
+<tr class="highlight"><td class="name">Base rev ($89m NTM)</td><td class="num">1.9×</td><td class="num">2.3×</td><td class="num orange">3.1×</td><td class="num orange">3.5×</td><td class="num orange">4.0×</td><td class="num">4.4×</td></tr>
+<tr><td class="name">High rev ($98m NTM)</td><td class="num">2.1×</td><td class="num">2.6×</td><td class="num">3.4×</td><td class="num">3.9×</td><td class="num">4.4×</td><td class="num">4.9×</td></tr>
+<tr><td class="name">Bull rev ($105m NTM)</td><td class="num">2.3×</td><td class="num">2.8×</td><td class="num">3.7×</td><td class="num">4.2×</td><td class="num">4.7×</td><td class="num">5.2×</td></tr>
+</tbody></table>
+
+<div class="grid-3" style="margin-top:24px">
+<div class="stat-block">
+<div class="stat-label">Bear case (downside)</div>
+<div class="stat-value red">1.5× / 12%</div>
+<div class="stat-sub">PE buyer · 8-10× · $70m rev · capital preservation</div>
+</div>
+<div class="stat-block orange big">
+<div class="stat-label">Base case (central)</div>
+<div class="stat-value orange big">3.1× / 31%</div>
+<div class="stat-sub">Strategic · 14× · $89m rev · 3.5yr · $1.25bn exit</div>
+</div>
+<div class="stat-block">
+<div class="stat-label">Bull case (upside)</div>
+<div class="stat-value gold">4.4× / 45%</div>
+<div class="stat-sub">AWS/MSFT auction · 20× · $105m rev · $2.1bn exit</div>
+</div>
+</div>
+
+<h2>Cash flow profile · <em>$m</em></h2>
+<table class="data-table">
+<thead><tr><th>Year</th><th class="r">2026</th><th class="r">2027</th><th class="r">2028</th><th class="r">2029</th><th class="r">Cumulative</th></tr></thead>
+<tbody>
+<tr><td class="name">Equity deployment</td><td class="num red">($280m)</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">($280m)</td></tr>
+<tr><td class="name">Operating cash flow (post-interest)</td><td class="num">$0</td><td class="num">$3m</td><td class="num">$8m</td><td class="num">$14m</td><td class="num">$25m</td></tr>
+<tr><td class="name">Debt paydown (mandatory)</td><td class="num">—</td><td class="num red">($2m)</td><td class="num red">($5m)</td><td class="num red">($8m)</td><td class="num red">($15m)</td></tr>
+<tr><td class="name">Exit proceeds (central)</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num green">$870m</td><td class="num green">$870m</td></tr>
+<tr class="total"><td class="name">Net to Permira equity</td><td class="num red">($280m)</td><td class="num">$1m</td><td class="num">$3m</td><td class="num green">$876m</td><td class="num green">$600m</td></tr>
+</tbody></table>
+
+<div class="bottom-line">
+<div class="bl-tag">The asymmetry</div>
+<div class="bl-text">Bear case (forced financial buyer, multiple compression): <strong>MOIC 1.5×, capital preserved.</strong> Base case (strategic sale, median multiples): <strong>MOIC 3.1×, IRR 31%.</strong> Bull case (AWS/MSFT auction, premium multiples): <strong>MOIC 4.4×, IRR 45%.</strong> <em>The distribution is tightly concentrated in the 2.5–3.5× zone — this is not a venture bet; it is a controlled-process buyout.</em></div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 09 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 10: RISKS ═════════════ -->
+<section class="slide" id="risks">
+<div class="slide-header">
+<span class="slide-num">10 · Risks &amp; Mitigants</span>
+<span class="slide-tag">What can go wrong and how we protect against it</span>
+</div>
+
+<h1 class="slide-title">Known risks · <em>and how the structure defends against each</em></h1>
+<p class="slide-subtitle">Four risk categories need to be addressed: regulatory, competitive, commercial, and exit. Each has observable mitigants either in the structure of the deal or in the nature of the asset itself. None represents a deal-breaker; collectively they argue for entry discipline rather than avoidance.</p>
+
+<div class="grid-2" style="margin-top:30px">
+<div>
+<h2 style="color:var(--red)">Regulatory risks</h2>
+<div class="labeled">
+<div class="labeled-label">CBRS band relocation</div>
+<div class="labeled-body"><strong>Risk:</strong> AT&amp;T has lobbied to relocate CBRS to open the 3.5 GHz band for licensed full-power use.<br/><strong>Mitigant:</strong> White House "Winning the 6G Race" memo (Dec 2025) confirms no political will to disrupt CBRS. Bipartisan Senate letter (Mar 2026) reinforces. 420k devices deployed creates constituency. <em>Materially de-risked over past 18 months.</em></div>
+</div>
+<div class="labeled">
+<div class="labeled-label">High-power authorisation</div>
+<div class="labeled-body"><strong>Risk:</strong> FCC allowing higher power levels could fragment the ecosystem.<br/><strong>Mitigant:</strong> FCC chair Carr has said CBRS is not a priority; high-power ruling pushed back beyond 2026. Federated's SAS function remains required regardless of power level.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">DOD coordination framework</div>
+<div class="labeled-body"><strong>Risk:</strong> Changes to military incumbent protection could impact SAS architecture.<br/><strong>Mitigant:</strong> Federated is one of only two operators with the DOD coordination interface — changes entrench incumbents.</div>
+</div>
+</div>
+<div>
+<h2 style="color:var(--red)">Competitive risks</h2>
+<div class="labeled">
+<div class="labeled-label">Google re-enters CBRS</div>
+<div class="labeled-body"><strong>Risk:</strong> Google changes course and reinvests in CBRS competitively.<br/><strong>Mitigant:</strong> Google has now exited twice (first from marketing, progressively from operations). Re-entry would take 2+ years to be credible. Customer migration momentum is entrenched with Federated.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">New SAS entrant</div>
+<div class="labeled-body"><strong>Risk:</strong> A new hyperscaler-backed SAS provider emerges.<br/><strong>Mitigant:</strong> FCC certification + DOD interface + 10-year operational history is effectively a 3-year greenfield barrier. More likely outcome: hyperscaler acquires Federated (our exit thesis).</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Pricing power overstated</div>
+<div class="labeled-body"><strong>Risk:</strong> Customer pushback to ASP increases; churn to alternative access methods.<br/><strong>Mitigant:</strong> Alternative access is Wi-Fi (inferior for industrial) or licensed spectrum (vastly more expensive). Price elasticity is low within any reasonable uplift range.</div>
+</div>
+</div>
+</div>
+
+<div class="grid-2">
+<div>
+<h2 style="color:var(--red)">Commercial risks</h2>
+<div class="labeled">
+<div class="labeled-label">Private 5G slower than forecast</div>
+<div class="labeled-body"><strong>Risk:</strong> Enterprise private 5G adoption disappoints vs industry forecasts.<br/><strong>Mitigant:</strong> We underwrite to 25% market growth, well below the 30.6% consensus. BEAD and manufacturing reshoring are federal-policy-driven tailwinds independent of enterprise sentiment.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Customer concentration</div>
+<div class="labeled-body"><strong>Risk:</strong> Cable operator or carrier churn materially impacts revenue.<br/><strong>Mitigant:</strong> Due diligence item — need customer concentration metrics. Top-5 customer share assumed &lt;40%. Multi-year contracts standard.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">GTM transformation fails</div>
+<div class="labeled-body"><strong>Risk:</strong> Pricing / sales motion change does not deliver planned uplift.<br/><strong>Mitigant:</strong> Permira Value Creation Team has done this 6+ times (Zendesk, Mimecast, Informatica). Plan is explicit and milestone-based. If execution lags, thesis still works at organic growth + market share gain alone.</div>
+</div>
+</div>
+<div>
+<h2 style="color:var(--red)">Exit risks</h2>
+<div class="labeled">
+<div class="labeled-label">Strategic buyers withdraw</div>
+<div class="labeled-body"><strong>Risk:</strong> AWS and Microsoft both opt out; only PE buyers bid.<br/><strong>Mitigant:</strong> Infrastructure PE floor is 9-11× NTM = ~$800m = ~MOIC 1.9×. Downside is material but bounded.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">SaaS multiple compression</div>
+<div class="labeled-body"><strong>Risk:</strong> Broad SaaS multiples compress between 2026-2029.<br/><strong>Mitigant:</strong> We underwrite to 14× at exit, which is below current Mimecast-style precedent (9.1×) and Clearwater-style (13×). Monopoly + AI premium is durable.</div>
+</div>
+<div class="labeled">
+<div class="labeled-label">Hold period extends</div>
+<div class="labeled-body"><strong>Risk:</strong> Exit slips to 2030+ due to process delays.<br/><strong>Mitigant:</strong> Permira VIII vintage supports 5-year hold if needed. IRR compresses but MOIC holds with continued revenue growth.</div>
+</div>
+</div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">The backstop</div>
+<div class="bl-text">The deal structure at $400m entry <strong>creates approximately 20% of entry-value cushion</strong> before touching the preferred-stack floor. Combined with a real PE buyer universe at 9-11× floor multiple and the asset's durable regulatory moat, <em>the worst plausible outcome is capital preservation, not capital impairment.</em></div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 10 / 11</span></div>
+</section>
+
+<!-- ═════════════ SLIDE 11: RECOMMENDATION ═════════════ -->
+<section class="slide" id="recommendation">
+<div class="slide-header">
+<span class="slide-num">11 · Recommendation</span>
+<span class="slide-tag">The ask</span>
+</div>
+
+<h1 class="slide-title">The <em>ask</em></h1>
+<p class="slide-subtitle">Commit $280m of Permira VIII capital to a take-private of Federated Wireless at $400m enterprise value. Pursue a four-stage process: cap-table consolidation (May-Jul 2026), closing (Q4 2026), value creation (2027-Q3 2028), strategic process (Q1-Q3 2029). Exit via AWS / Microsoft auction at $1.1-1.4bn for MOIC 3.0-3.5× and IRR 28-34%.</p>
+
+<div class="big-number-block">
+<div class="bn-kicker">The deal in one number</div>
+<div class="bn-value">3.1× <em>MOIC</em> / 31% IRR</div>
+<div class="bn-caption">$280m equity cheque · 3.5-year hold · $870m net proceeds · strategic exit to AWS or Microsoft</div>
+</div>
+
+<h2>Proposed process timeline</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-date">May – July 2026</div>
+<div class="timeline-text"><strong>Phase 1 · Cap-table engagement.</strong> Confidential bilateral with Cerberus and Allied Minds to establish price, structure, and timing. NBO submission. ALM EGM approval vote (AIM requires 75% shareholder approval for material disposal).</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">Aug – Oct 2026</div>
+<div class="timeline-text"><strong>Phase 2 · Diligence and closing.</strong> Commercial DD (customer concentration, churn cohorts, ASP dynamics). Technology DD (SAS platform architecture, AI / data asset). Financial / tax / legal DD. Debt syndication via Permira Credit. SPA execution. Regulatory filings — CFIUS (given DOD radar coordination), HSR.</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">Nov 2026 – Q1 2027</div>
+<div class="timeline-text"><strong>Phase 3a · Transaction close.</strong> Expected close Q4 2026. Management transition plan. Board composition (Permira majority, CEO Tarazi retained, NVIDIA / AWS advisory observers).</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">2027 – Q3 2028</div>
+<div class="timeline-text"><strong>Phase 3b · Value creation.</strong> Pricing optimisation programme. Enterprise sales build-out. AI / data monetisation workstream (Permira Value Creation Team lead). AWS / Microsoft / NVIDIA strategic partnership deepening. GVP / 6 GHz TAM expansion. International pilot (UK / Saudi).</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">Q4 2028</div>
+<div class="timeline-text"><strong>Phase 4a · Exit preparation.</strong> Investment bank mandated. Exit process stress-tested. Management incentive alignment for process. Pre-marketing to strategic universe.</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-date">Q1 – Q3 2029</div>
+<div class="timeline-text"><strong>Phase 4b · Strategic auction.</strong> Formal process with AWS, Microsoft, NVIDIA, Cisco, Google, Nokia / Ericsson. Target signing Q3 2029, close Q4 2029.</div>
+</div>
+</div>
+
+<h2>What we need from IC</h2>
+<div class="grid-2">
+<div>
+<div class="stat-block orange big">
+<div class="stat-label">Approval requested</div>
+<div class="stat-value orange">$280m</div>
+<div class="stat-sub">Equity from Permira VIII · Technology allocation</div>
+</div>
+<div class="stat-block big" style="margin-top:14px">
+<div class="stat-label">Deal structure</div>
+<div class="stat-value">$400m</div>
+<div class="stat-sub">EV · 70% equity / 30% debt · $120m senior facility</div>
+</div>
+</div>
+<div>
+<div class="stat-block big">
+<div class="stat-label">Team</div>
+<div class="stat-value" style="font-size:22px">Ruder · Young · Riva</div>
+<div class="stat-sub">Partners leading · VCT support</div>
+</div>
+<div class="stat-block big" style="margin-top:14px">
+<div class="stat-label">Concentration</div>
+<div class="stat-value">1.7%</div>
+<div class="stat-sub">of Permira VIII fund · within concentration limits</div>
+</div>
+</div>
+</div>
+
+<div class="bottom-line">
+<div class="bl-tag">Why now · the ask in one paragraph</div>
+<div class="bl-text">Federated Wireless is the rare Permira setup — a structurally protected asset, at scale-up stage, in a market that compounds at 25%+, with a seller-motivated cap table, a defined strategic exit, and a direct overlap with the AI / data thesis the fund is positioning around. <em>We recommend the Investment Committee approve the $280m equity commitment to pursue Federated Wireless as Permira VIII's next US technology platform investment.</em></div>
+</div>
+
+<div class="slide-footer"><span>Project Spectrum · IC Memo</span><span>Page 11 / 11 · END</span></div>
+</section>
+<!-- SLIDES_MARKER -->
+
+<script>
+const chartDefaults={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{backgroundColor:'#0f1d33',borderColor:'#EC7016',borderWidth:1,titleColor:'#fff',bodyColor:'#e8eaef',titleFont:{family:'IBM Plex Mono',size:11},bodyFont:{family:'IBM Plex Mono',size:11},padding:10,cornerRadius:0,displayColors:false}}};
+window.addEventListener('DOMContentLoaded',()=>{
+// CHART: MARKET GROWTH
+const ctxM=document.getElementById('chart-market');
+if(ctxM){new Chart(ctxM,{type:'line',data:{labels:['2024','2025','2026','2027','2028','2029','2030','2031','2032','2033'],datasets:[{label:'US Enterprise 5G ($bn)',data:[1.3,1.9,2.8,4.2,6.4,9.8,15.0,23.0,35.3,54.1],borderColor:'#EC7016',backgroundColor:'rgba(236,112,22,0.1)',borderWidth:2.5,fill:true,tension:0.3,pointBackgroundColor:'#EC7016',pointBorderColor:'#0a1628',pointBorderWidth:2,pointRadius:4,pointHoverRadius:6,yAxisID:'y'},{label:'CBRS infrastructure ($bn)',data:[1.7,2.1,2.6,3.2,4.0,5.0,6.2,7.3,8.2,9.0],borderColor:'#4A7FB8',backgroundColor:'rgba(74,127,184,0.08)',borderWidth:2.5,fill:true,tension:0.3,pointBackgroundColor:'#4A7FB8',pointBorderColor:'#0a1628',pointBorderWidth:2,pointRadius:4,pointHoverRadius:6,yAxisID:'y'}]},options:{...chartDefaults,plugins:{...chartDefaults.plugins,tooltip:{...chartDefaults.plugins.tooltip,callbacks:{label:c=>c.dataset.label+': $'+c.parsed.y+'bn'}}},scales:{x:{ticks:{color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},grid:{color:'rgba(255,255,255,0.04)'}},y:{title:{display:true,text:'Market size ($bn)',color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},ticks:{color:'#8a95a9',font:{family:'IBM Plex Mono',size:10},callback:v=>'$'+v+'bn'},grid:{color:'rgba(255,255,255,0.04)'},beginAtZero:true}}}});}
+
+// CHART: VALUATION FRAMEWORKS (horizontal bar)
+const ctxV=document.getElementById('chart-val');
+if(ctxV){new Chart(ctxV,{type:'bar',data:{labels:['Precedent M&A (median 11×)','Public trading comps (median 14×)','Monopoly comps (median 12×)','Rule of 40 (2028E score 50)','Strategic acquirers (AWS/MSFT)','Project Spectrum OFFER'],datasets:[{label:'Low',data:[280,300,300,380,460,400],backgroundColor:'rgba(74,127,184,0.0)',borderColor:'rgba(74,127,184,0.0)',borderWidth:0,stack:'stack'},{label:'Range',data:[120,140,120,120,120,0],backgroundColor:['rgba(74,127,184,0.5)','rgba(74,127,184,0.5)','rgba(74,127,184,0.5)','rgba(74,127,184,0.5)','rgba(74,127,184,0.5)','rgba(236,112,22,1.0)'],borderColor:['#4A7FB8','#4A7FB8','#4A7FB8','#4A7FB8','#4A7FB8','#EC7016'],borderWidth:2,stack:'stack'}]},options:{...chartDefaults,indexAxis:'y',plugins:{...chartDefaults.plugins,tooltip:{...chartDefaults.plugins.tooltip,callbacks:{label:c=>{const low=c.chart.data.datasets[0].data[c.dataIndex];const range=c.chart.data.datasets[1].data[c.dataIndex];if(range===0)return'Offer: $'+low+'m';return'Range: $'+low+'m – $'+(low+range)+'m';}}}},scales:{x:{title:{display:true,text:'Enterprise value ($m)',color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},ticks:{color:'#8a95a9',font:{family:'IBM Plex Mono',size:10},callback:v=>'$'+v+'m'},grid:{color:'rgba(255,255,255,0.04)'},stacked:true,min:0,max:700},y:{ticks:{color:'#e8eaef',font:{family:'Inter',size:11,weight:'500'}},grid:{display:false},stacked:true}}}});}
+
+// CHART: MOIC SENSITIVITY
+const ctxMo=document.getElementById('chart-moic');
+if(ctxMo){new Chart(ctxMo,{type:'line',data:{labels:['8×','10×','12×','14×','16×','18×','20×','22×'],datasets:[{label:'Bear rev ($70m NTM)',data:[0.8,1.2,1.5,2.1,2.5,2.8,3.1,3.4],borderColor:'#C44040',backgroundColor:'transparent',borderWidth:2.5,fill:false,tension:0.1,pointBackgroundColor:'#C44040',pointBorderColor:'#0a1628',pointBorderWidth:2,pointRadius:4},{label:'Base rev ($89m NTM)',data:[1.5,1.9,2.3,3.1,3.5,4.0,4.4,4.8],borderColor:'#D4A84B',backgroundColor:'transparent',borderWidth:2.5,fill:false,tension:0.1,pointBackgroundColor:'#D4A84B',pointBorderColor:'#0a1628',pointBorderWidth:2,pointRadius:4},{label:'Bull rev ($105m NTM)',data:[1.9,2.3,2.8,3.7,4.2,4.7,5.2,5.7],borderColor:'#EC7016',backgroundColor:'transparent',borderWidth:2.5,fill:false,tension:0.1,pointBackgroundColor:'#EC7016',pointBorderColor:'#0a1628',pointBorderWidth:2,pointRadius:4},{label:'2× MOIC threshold',data:[2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0],borderColor:'#8a95a9',borderWidth:1,borderDash:[4,4],pointRadius:0,fill:false}]},options:{...chartDefaults,plugins:{...chartDefaults.plugins,tooltip:{...chartDefaults.plugins.tooltip,mode:'index',intersect:false,callbacks:{title:c=>'Exit multiple: '+c[0].label+' NTM',label:c=>c.dataset.label+': '+c.parsed.y+'× MOIC'}}},scales:{x:{title:{display:true,text:'Exit multiple (× NTM recurring revenue)',color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},ticks:{color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},grid:{color:'rgba(255,255,255,0.04)'}},y:{title:{display:true,text:'MOIC on $280m equity',color:'#8a95a9',font:{family:'IBM Plex Mono',size:10}},ticks:{color:'#8a95a9',font:{family:'IBM Plex Mono',size:10},callback:v=>v+'×'},grid:{color:'rgba(255,255,255,0.04)'},beginAtZero:true}}}});}
+});
+</script>
+
+</body>
+</html>
